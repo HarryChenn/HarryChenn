@@ -1,7 +1,5 @@
 # Hi, I'm Harry
 
-I build interactive things for the web, mostly with AI coding agents.
-
 <table>
   <tr>
     <td width="50%" valign="top">
