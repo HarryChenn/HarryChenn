@@ -18,7 +18,3 @@
     </td>
   </tr>
 </table>
-
-### Find me
-
-<a href="https://www.linkedin.com/in/yuanhanchen"><img src="assets/linkedin.svg" alt="LinkedIn" width="36" height="36"></a>
