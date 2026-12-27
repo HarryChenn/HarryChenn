@@ -21,12 +21,6 @@ I build interactive things for the web, mostly with AI coding agents.
   </tr>
 </table>
 
-### What I work with
-
-**Web:** TypeScript, React, Three.js, WebRTC, Vite<br>
-**Machine learning and data:** Python, PyTorch, OpenCV, pandas<br>
-**AI coding:** Claude Code
-
 ### Find me
 
-[LinkedIn](https://www.linkedin.com/in/yuanhanchen)
+<a href="https://www.linkedin.com/in/yuanhanchen"><img src="assets/linkedin.svg" alt="LinkedIn" width="36" height="36"></a>
