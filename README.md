@@ -1,5 +1,7 @@
 # Hi, I'm Harry
 
+## Projects
+
 <table>
   <tr>
     <td width="50%">
@@ -32,6 +34,22 @@
       <p>Could you live together? Answer twelve questions to furnish a room, swap links with a possible roommate and compare the two rooms side by side.</p>
       <p><a href="https://harrychenn.github.io/Awise/"><b>Try it</b></a> · <a href="https://github.com/HarryChenn/Awise">Code</a></p>
       <p><i>TypeScript, React, Three.js</i></p>
+    </td>
+  </tr>
+</table>
+
+## Research
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://harrychenn.github.io/Animation-Prediction/"><img src="assets/animation-prediction.jpg" alt="Scatter plot of predicted against actual audience for TV anime, under the headline: About 40% of an anime's popularity can be seen coming"></a>
+    </td>
+    <td width="50%">
+      <h3>Animation Prediction</h3>
+      <p>How much of an anime's popularity can be predicted before it airs? About 40%, judging by genre, source material, studio and franchise. Tested on 1,192 TV anime from 2010 to 2018.</p>
+      <p><a href="https://harrychenn.github.io/Animation-Prediction/"><b>Read it</b></a> · <a href="https://github.com/HarryChenn/Animation-Prediction">Code</a></p>
+      <p><i>Python, pandas, scikit-learn</i></p>
     </td>
   </tr>
 </table>
