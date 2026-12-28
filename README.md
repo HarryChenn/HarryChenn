@@ -3,9 +3,9 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://harrychenn.github.io/Vinyl_Player_Simulator/"><img src="assets/vinyl.jpg" alt="A 3D walnut turntable playing an orange marbled record"></a>
-      <h3>Vinyl Player Simulator</h3>
-      <p>Play records in your browser: slide one out of its sleeve, put it on a 3D turntable and drop the needle. Search covers 4.39 million albums.</p>
+      <a href="https://harrychenn.github.io/Vinyl_Player_Simulator/"><img src="assets/plavin.jpg" alt="PlaVin home page: a search box above rows of record covers"></a>
+      <h3>PlaVin</h3>
+      <p>A vinyl record simulator for your browser: slide one out of its sleeve, put it on a 3D turntable and drop the needle. Search covers 4.39 million albums.</p>
       <p><a href="https://harrychenn.github.io/Vinyl_Player_Simulator/"><b>Try it</b></a> · <a href="https://github.com/HarryChenn/Vinyl_Player_Simulator">Code</a></p>
       <p><i>TypeScript, React, Three.js, Go, Blender</i></p>
     </td>
