@@ -1,0 +1,33 @@
+name: Refresh project previews
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  push:
+    branches: [main]
+    paths: [README.md, .github/previews.mjs, .github/workflows/previews.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: previews
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - run: npm install --no-save --no-package-lock playwright-core@1.66.1
+      - run: node .github/previews.mjs
+      - name: Commit the pictures that changed
+        if: ${{ !cancelled() }}
+        run: |
+          git add assets
+          if git diff --cached --quiet; then echo "Nothing changed"; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh project previews'
+          git pull --rebase
+          git push
