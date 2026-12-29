@@ -5,18 +5,18 @@
 <table>
   <tr>
     <td width="50%">
-      <a href="https://harrychenn.github.io/PlaVin/"><img src="assets/plavin.jpg" alt="PlaVin home page: a search box above rows of record covers"></a>
+      <a href="https://harrychenn.github.io/PlaVin/"><img src="assets/plavin.jpg" alt="PlaVin home page"></a>
     </td>
     <td width="50%">
       <h3>PlaVin</h3>
-      <p>A vinyl record simulator for your browser: slide one out of its sleeve, put it on a 3D turntable and drop the needle. Search covers more than 4 million albums.</p>
+      <p>Play vinyl and CDs in your browser: slide a record out of its sleeve and drop the needle on a 3D turntable, or put a disc in the CD player. Search covers more than 4 million albums.</p>
       <p><a href="https://harrychenn.github.io/PlaVin/"><b>Try it</b></a> · <a href="https://github.com/HarryChenn/PlaVin">Code</a></p>
       <p><i>TypeScript, React, Three.js, Go, Blender</i></p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://harrychenn.github.io/PoCow/"><img src="assets/pocow.jpg" alt="PoCow home screen with a fan of cow-themed playing cards on a green table"></a>
+      <a href="https://harrychenn.github.io/PoCow/"><img src="assets/pocow.jpg" alt="PoCow home page"></a>
     </td>
     <td width="50%">
       <h3>PoCow</h3>
@@ -27,7 +27,7 @@
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://harrychenn.github.io/Awise/"><img src="assets/awise.jpg" alt="Awise home page next to a building cut open to show one furnished room per person"></a>
+      <a href="https://harrychenn.github.io/Awise/"><img src="assets/awise.jpg" alt="Awise home page"></a>
     </td>
     <td width="50%">
       <h3>Awise</h3>
@@ -43,11 +43,11 @@
 <table>
   <tr>
     <td width="50%">
-      <a href="https://harrychenn.github.io/Animation-Prediction/"><img src="assets/animation-prediction.jpg" alt="Scatter plot of predicted against actual audience for TV anime, under the headline: About 40% of an anime's popularity can be seen coming"></a>
+      <a href="https://harrychenn.github.io/Animation-Prediction/"><img src="assets/animation-prediction.jpg" alt="Animation Prediction home page"></a>
     </td>
     <td width="50%">
       <h3>Animation Prediction</h3>
-      <p>How much of an anime's popularity can be predicted before it airs? About 40%, judging by genre, source material, studio and franchise. Tested on 1,192 TV anime from 2010 to 2018.</p>
+      <p>How much of an anime's popularity can be predicted before it airs? This study trains a model on earlier shows and tests it on later ones, using only genre, source material, studio, franchise and staff.</p>
       <p><a href="https://harrychenn.github.io/Animation-Prediction/"><b>Read it</b></a> · <a href="https://github.com/HarryChenn/Animation-Prediction">Code</a></p>
       <p><i>Python, pandas, scikit-learn</i></p>
     </td>

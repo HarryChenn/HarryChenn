@@ -2,7 +2,7 @@ name: Refresh project previews
 
 on:
   schedule:
-    - cron: '17 * * * *'
+    - cron: '7,22,37,52 * * * *'  # GitHub skips many scheduled runs, so ask often
   push:
     branches: [main]
     paths: [README.md, .github/previews.mjs, .github/workflows/previews.yml]
