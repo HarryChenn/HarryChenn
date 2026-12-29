@@ -6,7 +6,7 @@ on:
   push:
     branches: [main]
     paths: [README.md, .github/previews.mjs, .github/workflows/previews.yml]
-  workflow_dispatch:
+  workflow_dispatch:  # the project sites call this right after they are published
 
 permissions:
   contents: write
@@ -20,6 +20,9 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - run: npm install --no-save --no-package-lock playwright-core@1.66.1
+      - name: Wait until every server has the new version
+        if: github.event_name == 'workflow_dispatch'
+        run: sleep 90
       - run: node .github/previews.mjs
       - name: Commit the pictures that changed
         if: ${{ !cancelled() }}
